@@ -1,0 +1,32 @@
+{
+  "app_name": "SimpleCounter",
+  "navigation_type": "stack",
+  "theme_colors": {
+    "primary": "#2196F3",
+    "secondary": "#FFC107"
+  },
+  "pages": [
+    {
+      "id": "counter",
+      "component_name": "CounterPage",
+      "title": "Counter",
+      "description": "Main counter screen with increment/decrement buttons and display",
+      "type": "core"
+    },
+    {
+      "id": "reset",
+      "component_name": "ResetPage",
+      "title": "Reset Counter",
+      "description": "Confirmation dialog to reset counter to zero",
+      "type": "core"
+    },
+    {
+      "id": "history",
+      "component_name": "HistoryPage",
+      "title": "Counter History",
+      "description": "View previous counter values and timestamps",
+      "type": "placeholder",
+      "suggested_prompt": "Add history tracking to show counter changes over time"
+    }
+  ]
+}
