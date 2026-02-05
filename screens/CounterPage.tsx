@@ -114,7 +114,7 @@ export default function CounterPage({ navigation }: CounterPageProps) {
         ]}
       >
         <Ionicons name="calculator" size={32} color={AppTheme.colors.primary} />
-        <Text style={styles.headerTitle}>Simple Counter</Text>
+        <Text style={styles.headerTitle}>Simple Counter 23</Text>
       </Animated.View>
 
       {/* Counter Display Card */}
