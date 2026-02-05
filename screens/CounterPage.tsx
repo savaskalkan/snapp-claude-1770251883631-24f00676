@@ -96,7 +96,7 @@ export default function CounterPage({ navigation }: CounterPageProps) {
 
   return (
     <View style={styles.container}>
-      <StatusBar barStyle="light-content" backgroundColor={AppTheme.colors.background} />
+      <StatusBar barStyle="dark-content" backgroundColor={AppTheme.colors.background} />
 
       {/* Header */}
       <Animated.View

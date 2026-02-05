@@ -1,47 +1,47 @@
 // This file contains ONLY theme definitions - no imports, no logic
 
-export const DarkTheme = {
+export const LightTheme = {
   colors: {
-    // Counter app premium colors (dark mode)
-    primary: '#64B5F6',
-    primaryLight: '#90CAF9',
-    primaryDark: '#42A5F5',
-    secondary: '#FFD54F',
-    secondaryLight: '#FFE082',
-    secondaryDark: '#FFCA28',
+    // Counter app premium colors
+    primary: '#2196F3',
+    primaryLight: '#64B5F6',
+    primaryDark: '#1976D2',
+    secondary: '#FFC107',
+    secondaryLight: '#FFD54F',
+    secondaryDark: '#FFA000',
 
-    // UI Colors (dark mode)
-    background: '#121212',
-    surface: '#1E1E1E',
-    card: '#2C2C2C',
-    text: '#FFFFFF',
-    textSecondary: '#B0B0B0',
-    textMuted: '#757575',
-    border: '#3A3A3A',
-    divider: '#2A2A2A',
+    // UI Colors
+    background: '#F5F7FA',
+    surface: '#FFFFFF',
+    card: '#FFFFFF',
+    text: '#1A1A1A',
+    textSecondary: '#6B7280',
+    textMuted: '#9CA3AF',
+    border: '#E5E7EB',
+    divider: '#F3F4F6',
 
     // Status colors
-    success: '#4ADE80',
-    error: '#F87171',
-    warning: '#FBBF24',
-    info: '#60A5FA',
+    success: '#10B981',
+    error: '#EF4444',
+    warning: '#F59E0B',
+    info: '#3B82F6',
 
     // Modern gradient presets for premium look
     gradient: {
-      primary: ['#64B5F6', '#42A5F5'],
-      secondary: ['#FFD54F', '#FFCA28'],
+      primary: ['#2196F3', '#1976D2'],
+      secondary: ['#FFC107', '#FFA000'],
       success: ['#11998e', '#38ef7d'],
       info: ['#4facfe', '#00f2fe'],
       warning: ['#fa709a', '#fee140'],
       danger: ['#ee0979', '#ff6a00'],
       dark: ['#232526', '#414345'],
     },
-    // Glassmorphism colors (dark mode)
+    // Glassmorphism colors
     glass: {
-      light: 'rgba(255, 255, 255, 0.05)',
-      medium: 'rgba(255, 255, 255, 0.1)',
-      dark: 'rgba(0, 0, 0, 0.3)',
-      border: 'rgba(255, 255, 255, 0.1)',
+      light: 'rgba(255, 255, 255, 0.1)',
+      medium: 'rgba(255, 255, 255, 0.2)',
+      dark: 'rgba(0, 0, 0, 0.1)',
+      border: 'rgba(255, 255, 255, 0.18)',
     },
   },
   spacing: {
@@ -148,4 +148,4 @@ export const DarkTheme = {
   },
 };
 
-export const AppTheme = DarkTheme;
+export const AppTheme = LightTheme;
